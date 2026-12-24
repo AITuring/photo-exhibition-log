@@ -1,0 +1,12 @@
+*
+!/.gitignore
+!/README.md
+!/SKILL.md
+!/agents/
+!/agents/openai.yaml
+!/scripts/
+!/scripts/*.py
+!/scripts/*.swift
+!/references/
+!/references/catalog.csv
+!/references/method.md

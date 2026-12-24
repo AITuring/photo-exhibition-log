@@ -1,0 +1,4 @@
+interface:
+  display_name: "照片看展年鉴"
+  short_description: "从照片和拍摄时间识别参观场馆、核对展名与展期，去重统计全年看展记录"
+  default_prompt: "用 $photo-exhibition-log 整理我指定的照片目录，核对展览后统计常设展、特展和到馆次数。"
